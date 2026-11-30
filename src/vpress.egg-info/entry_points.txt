@@ -1,0 +1,2 @@
+[console_scripts]
+vpress = vpress.cli:main
