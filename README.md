@@ -103,7 +103,7 @@ Chunk nonces include a **final-chunk flag**, so truncating an archive at a chunk
 V-Press is not yet published to PyPI. Install from source:
 
 ```bash
-git clone [<repo-url>](https://github.com/vna-07/v-press)
+git clone (https://github.com/vna-07/v-press)
 cd vpress
 pip install -e .
 ```
